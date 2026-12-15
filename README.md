@@ -1,4 +1,4 @@
-## Sobre mim
+## About
 
 - 💻 Web development with focus on front end.
 - 🎓 Currently pursuing a bachelor's degree in Computer Science.
